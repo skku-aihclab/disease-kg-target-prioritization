@@ -1,0 +1,19 @@
+window	input_date	component	source_release	release_date_or_note	licence	redistributed_here
+2017	2017-06-01	PPI	STRING v10.0	2015-04	STRING v10 academic licence (no third-party redistribution)	NO (rebuild script only, pending STRING confirmation)
+2017	2017-06-01	GO ontology + human GAF	GO release 2017-06-01	2017-06-01	CC BY 4.0	yes
+2017	2017-06-01	Reactome members + hierarchy	as shipped in Open Targets 17.06	2017-06	Reactome CC0 (licence at that date UNVERIFIED, CC BY at worst)	yes
+2017	2017-06-01	Disease seeds	Open Targets 17.06 association evidence (non-drug, non-literature)	2017-06	OT CC0; per-source terms apply	public file excludes restricted sources
+2019	2019-06-01	PPI	STRING v11.0	2019-01	CC BY 4.0	yes
+2019	2019-06-01	GO ontology + human GAF	GO release 2019-06-01	2019-06-01	CC BY 4.0	yes
+2019	2019-06-01	Reactome	as shipped in Open Targets 19.06	2019-06	CC0	yes
+2019	2019-06-01	Disease seeds	Open Targets 19.06	2019-06	OT CC0; per-source terms apply	public file excludes restricted sources
+2021	2021-06-01	PPI	STRING v11.5	2021-08-12 (+72 d after input date)	CC BY 4.0	yes
+2021	2021-06-01	GO ontology + human GAF	GO release 2021-06-16	2021-06-16 (+15 d)	CC BY 4.0	yes
+2021	2021-06-01	Reactome	as shipped in Open Targets 21.06	2021-06	CC0	yes
+2021	2021-06-01	Disease seeds	Open Targets 21.06	2021-06	OT CC0; per-source terms apply	public file excludes restricted sources
+2023	2023-06-01	PPI	STRING v12.0	2023-07 (about +55 d)	CC BY 4.0	yes
+2023	2023-06-01	GO ontology + human GAF	GO release 2023-06-11	2023-06-11 (+10 d)	CC BY 4.0	yes
+2023	2023-06-01	Reactome	as shipped in Open Targets 23.06	2023-06	CC0	yes
+2023	2023-06-01	Disease seeds	Open Targets 23.06	2023-06	OT CC0; per-source terms apply	public file excludes restricted sources
+all	-	Display names	OT 26.09 target symbols / HGNC 2023-06-01; Reactome current names	labels only, not model inputs	HGNC CC0; Ensembl no restrictions	yes
+all	-	Disease identifiers	Open Targets 26.09 (EFO Apache 2.0; MONDO CC BY 4.0)	-	Apache 2.0 / CC BY 4.0	yes

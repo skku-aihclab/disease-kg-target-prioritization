@@ -1,0 +1,462 @@
+{
+ "wm2": {
+  "year": 2017,
+  "cfg": {
+   "rel": "17.06",
+   "tag": "1706",
+   "ta": "2017-06-01",
+   "tb": "2019-06-01",
+   "string": "v10",
+   "go": "wm2_2017-06-01",
+   "go_ot": "go_ot_ot1706_ensg.tsv.gz",
+   "rx": "reactome_ot_ot1706_ensg.tsv",
+   "rxh": "reactome_ot1706_hierarchy.tsv",
+   "ensp": "string_v10_ensp2ensg.tsv"
+  },
+  "nodes": {
+   "protein": 20400,
+   "go_term": 40515,
+   "go_bp": 29577,
+   "go_mf": 10938,
+   "reactome_pathway": 1913,
+   "total": 62828
+  },
+  "protein_with_ppi": 15539,
+  "protein_with_go": 17531,
+  "protein_with_rx": 10286,
+  "go_terms_annotated": 15555,
+  "go_hier_isa": 70057,
+  "go_hier_partof": 5424,
+  "go_hier_union": 75481,
+  "rx_lowest_member_pairs": 34673,
+  "rx_hier_rows_in_bundle": 2161,
+  "relations": {
+   "ppi": {
+    "directed_edges": 641970,
+    "unique": 641970,
+    "self_loops": 0,
+    "w_min": 0.7,
+    "w_max": 0.999,
+    "undirected_pairs": 320985,
+    "symmetric": true
+   },
+   "prot>go": {
+    "directed_edges": 182990,
+    "unique": 182990,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go>prot": {
+    "directed_edges": 182990,
+    "unique": 182990,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go_c>p": {
+    "directed_edges": 75481,
+    "unique": 75481,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go_p>c": {
+    "directed_edges": 75481,
+    "unique": 75481,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "prot>rx": {
+    "directed_edges": 108723,
+    "unique": 108723,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx>prot": {
+    "directed_edges": 108723,
+    "unique": 108723,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx_c>p": {
+    "directed_edges": 1957,
+    "unique": 1957,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx_p>c": {
+    "directed_edges": 1957,
+    "unique": 1957,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   }
+  },
+  "edges_directed_total": 1380272,
+  "edges_undirected_total": 690136,
+  "diseases": {
+   "pool_all": 465,
+   "pool_neuro": 79,
+   "seed_pairs_all": 78323,
+   "seeds_per_disease_median": 24.0,
+   "seeds_per_disease_iqr": [
+    0.0,
+    122.0
+   ],
+   "diseases_zero_seeds": 122,
+   "seed_pairs_neuro": 9906,
+   "seeds_neuro_median": 25.0
+  },
+  "tractability_nonzero_sm": 0
+ },
+ "wm1": {
+  "year": 2019,
+  "cfg": {
+   "rel": "19.06",
+   "tag": "1906",
+   "ta": "2019-06-01",
+   "tb": "2021-06-01",
+   "string": "v11.0",
+   "go": "wm1_2019-06-01",
+   "go_ot": "go_ot_ot1906_ensg.tsv.gz",
+   "rx": "reactome_ot_ot1906_ensg.tsv",
+   "rxh": "reactome_ot1906_hierarchy.tsv",
+   "ensp": "string_v11.0_ensp2ensg.tsv"
+  },
+  "nodes": {
+   "protein": 19566,
+   "go_term": 40791,
+   "go_bp": 29706,
+   "go_mf": 11085,
+   "reactome_pathway": 2224,
+   "total": 62581
+  },
+  "protein_with_ppi": 17185,
+  "protein_with_go": 17831,
+  "protein_with_rx": 10536,
+  "go_terms_annotated": 16326,
+  "go_hier_isa": 70968,
+  "go_hier_partof": 5398,
+  "go_hier_union": 76366,
+  "rx_lowest_member_pairs": 38416,
+  "rx_hier_rows_in_bundle": 2277,
+  "relations": {
+   "ppi": {
+    "directed_edges": 841068,
+    "unique": 841068,
+    "self_loops": 0,
+    "w_min": 0.7,
+    "w_max": 0.999,
+    "undirected_pairs": 420534,
+    "symmetric": true
+   },
+   "prot>go": {
+    "directed_edges": 197572,
+    "unique": 197572,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go>prot": {
+    "directed_edges": 197572,
+    "unique": 197572,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go_c>p": {
+    "directed_edges": 76366,
+    "unique": 76366,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go_p>c": {
+    "directed_edges": 76366,
+    "unique": 76366,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "prot>rx": {
+    "directed_edges": 109013,
+    "unique": 109013,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx>prot": {
+    "directed_edges": 109013,
+    "unique": 109013,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx_c>p": {
+    "directed_edges": 2246,
+    "unique": 2246,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx_p>c": {
+    "directed_edges": 2246,
+    "unique": 2246,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   }
+  },
+  "edges_directed_total": 1611462,
+  "edges_undirected_total": 805731,
+  "diseases": {
+   "pool_all": 737,
+   "pool_neuro": 141,
+   "seed_pairs_all": 121543,
+   "seeds_per_disease_median": 17.0,
+   "seeds_per_disease_iqr": [
+    1.0,
+    119.0
+   ],
+   "diseases_zero_seeds": 175,
+   "seed_pairs_neuro": 20013,
+   "seeds_neuro_median": 20.0
+  },
+  "tractability_nonzero_sm": 4432
+ },
+ "val": {
+  "year": 2021,
+  "cfg": {
+   "rel": "21.06",
+   "tag": "2106",
+   "ta": "2021-06-01",
+   "tb": "2023-06-01",
+   "string": "v11.5",
+   "go": "t1m_2021-06-16",
+   "go_ot": "go_ot_ot2106_ensg.tsv.gz",
+   "rx": "reactome_ot_ot2106_ensg.tsv",
+   "rxh": "reactome_ot2106_hierarchy.tsv",
+   "ensp": "string_v11.5_ensp2ensg.tsv"
+  },
+  "nodes": {
+   "protein": 19566,
+   "go_term": 39740,
+   "go_bp": 28578,
+   "go_mf": 11162,
+   "reactome_pathway": 2437,
+   "total": 61743
+  },
+  "protein_with_ppi": 16814,
+  "protein_with_go": 18142,
+  "protein_with_rx": 10487,
+  "go_terms_annotated": 16688,
+  "go_hier_isa": 66209,
+  "go_hier_partof": 5121,
+  "go_hier_union": 71330,
+  "rx_lowest_member_pairs": 39138,
+  "rx_hier_rows_in_bundle": 2555,
+  "relations": {
+   "ppi": {
+    "directed_edges": 505968,
+    "unique": 505968,
+    "self_loops": 0,
+    "w_min": 0.7,
+    "w_max": 0.999,
+    "undirected_pairs": 252984,
+    "symmetric": true
+   },
+   "prot>go": {
+    "directed_edges": 207587,
+    "unique": 207587,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go>prot": {
+    "directed_edges": 207587,
+    "unique": 207587,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go_c>p": {
+    "directed_edges": 71330,
+    "unique": 71330,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go_p>c": {
+    "directed_edges": 71330,
+    "unique": 71330,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "prot>rx": {
+    "directed_edges": 111764,
+    "unique": 111764,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx>prot": {
+    "directed_edges": 111764,
+    "unique": 111764,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx_c>p": {
+    "directed_edges": 2456,
+    "unique": 2456,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx_p>c": {
+    "directed_edges": 2456,
+    "unique": 2456,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   }
+  },
+  "edges_directed_total": 1292242,
+  "edges_undirected_total": 646121,
+  "diseases": {
+   "pool_all": 1006,
+   "pool_neuro": 184,
+   "seed_pairs_all": 129430,
+   "seeds_per_disease_median": 9.0,
+   "seeds_per_disease_iqr": [
+    1.0,
+    71.0
+   ],
+   "diseases_zero_seeds": 217,
+   "seed_pairs_neuro": 20562,
+   "seeds_neuro_median": 10.0
+  },
+  "tractability_nonzero_sm": 5192
+ },
+ "test": {
+  "year": 2023,
+  "cfg": {
+   "rel": "23.06",
+   "tag": "2306",
+   "ta": "2023-06-01",
+   "tb": "2026-10-01",
+   "string": "v12",
+   "go": "t0_2023-06-11",
+   "go_ot": "go_ot_ot2306_ensg.tsv.gz",
+   "rx": "reactome_ot_ot2306_ensg.tsv",
+   "rxh": "reactome_ot2306_hierarchy.tsv",
+   "ensp": "string_ensp2ensg.tsv"
+  },
+  "nodes": {
+   "protein": 19699,
+   "go_term": 38896,
+   "go_bp": 27668,
+   "go_mf": 11228,
+   "reactome_pathway": 2571,
+   "total": 61166
+  },
+  "protein_with_ppi": 16201,
+  "protein_with_go": 18327,
+  "protein_with_rx": 10913,
+  "go_terms_annotated": 16951,
+  "go_hier_isa": 63967,
+  "go_hier_partof": 4980,
+  "go_hier_union": 68947,
+  "rx_lowest_member_pairs": 43875,
+  "rx_hier_rows_in_bundle": 2633,
+  "relations": {
+   "ppi": {
+    "directed_edges": 473860,
+    "unique": 473860,
+    "self_loops": 0,
+    "w_min": 0.7,
+    "w_max": 0.999,
+    "undirected_pairs": 236930,
+    "symmetric": true
+   },
+   "prot>go": {
+    "directed_edges": 203439,
+    "unique": 203439,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go>prot": {
+    "directed_edges": 203439,
+    "unique": 203439,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go_c>p": {
+    "directed_edges": 68947,
+    "unique": 68947,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "go_p>c": {
+    "directed_edges": 68947,
+    "unique": 68947,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "prot>rx": {
+    "directed_edges": 124535,
+    "unique": 124535,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx>prot": {
+    "directed_edges": 124535,
+    "unique": 124535,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx_c>p": {
+    "directed_edges": 2589,
+    "unique": 2589,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   },
+   "rx_p>c": {
+    "directed_edges": 2589,
+    "unique": 2589,
+    "self_loops": 0,
+    "w_min": 1.0,
+    "w_max": 1.0
+   }
+  },
+  "edges_directed_total": 1272880,
+  "edges_undirected_total": 636440,
+  "diseases": {
+   "pool_all": 1131,
+   "pool_neuro": 204,
+   "seed_pairs_all": 169377,
+   "seeds_per_disease_median": 17.0,
+   "seeds_per_disease_iqr": [
+    2.0,
+    106.0
+   ],
+   "diseases_zero_seeds": 203,
+   "seed_pairs_neuro": 25818,
+   "seeds_neuro_median": 18.0
+  },
+  "tractability_nonzero_sm": 0
+ }
+}

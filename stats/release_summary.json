@@ -1,0 +1,100 @@
+{
+ "2017": {
+  "window": "wm2",
+  "nodes": {
+   "go_term": 40515,
+   "protein": 20400,
+   "reactome_pathway": 1913
+  },
+  "edges": {
+   "annotated_with|GAF_direct": 182990,
+   "go_child_of|is_a": 70057,
+   "go_child_of|part_of": 5424,
+   "interacts_with|STRING_combined": 320985,
+   "member_of|ancestor_propagated": 74050,
+   "member_of|lowest_level": 34673,
+   "subpathway_of|Reactome_hierarchy": 1957
+  },
+  "missing_names": {
+   "protein": 722,
+   "reactome_pathway": 1
+  },
+  "seed_rows": 92914,
+  "seed_pairs": 78323,
+  "diseases": 465,
+  "isolated_proteins": 2115
+ },
+ "2019": {
+  "window": "wm1",
+  "nodes": {
+   "go_term": 40791,
+   "protein": 19566,
+   "reactome_pathway": 2224
+  },
+  "edges": {
+   "annotated_with|GAF_direct": 197572,
+   "go_child_of|is_a": 70968,
+   "go_child_of|part_of": 5398,
+   "interacts_with|STRING_combined": 420534,
+   "member_of|ancestor_propagated": 70597,
+   "member_of|lowest_level": 38416,
+   "subpathway_of|Reactome_hierarchy": 2246
+  },
+  "missing_names": {
+   "protein": 276,
+   "reactome_pathway": 1
+  },
+  "seed_rows": 151833,
+  "seed_pairs": 121543,
+  "diseases": 737,
+  "isolated_proteins": 845
+ },
+ "2021": {
+  "window": "val",
+  "nodes": {
+   "go_term": 39740,
+   "protein": 19566,
+   "reactome_pathway": 2437
+  },
+  "edges": {
+   "annotated_with|GAF_direct": 207587,
+   "go_child_of|is_a": 66209,
+   "go_child_of|part_of": 5121,
+   "interacts_with|STRING_combined": 252984,
+   "member_of|ancestor_propagated": 72626,
+   "member_of|lowest_level": 39138,
+   "subpathway_of|Reactome_hierarchy": 2456
+  },
+  "missing_names": {
+   "protein": 276
+  },
+  "seed_rows": 138580,
+  "seed_pairs": 129430,
+  "diseases": 1006,
+  "isolated_proteins": 735
+ },
+ "2023": {
+  "window": "test",
+  "nodes": {
+   "go_term": 38896,
+   "protein": 19699,
+   "reactome_pathway": 2571
+  },
+  "edges": {
+   "annotated_with|GAF_direct": 203439,
+   "go_child_of|is_a": 63967,
+   "go_child_of|part_of": 4980,
+   "interacts_with|STRING_combined": 236930,
+   "member_of|ancestor_propagated": 80660,
+   "member_of|lowest_level": 43875,
+   "subpathway_of|Reactome_hierarchy": 2589
+  },
+  "missing_names": {
+   "protein": 81
+  },
+  "seed_rows": 181674,
+  "seed_pairs": 169377,
+  "diseases": 1131,
+  "isolated_proteins": 811
+ }
+}

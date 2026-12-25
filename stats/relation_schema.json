@@ -1,0 +1,17 @@
+{
+ "node_types": {
+  "protein": {"id": "Ensembl gene ID (ENSG) of the STRING protein universe of the window (STRING ENSP mapped to ENSG)", "name": "HGNC/Open Targets 26.09 approved symbol (display only)"},
+  "go_term": {"id": "GO ID; non-obsolete biological_process and molecular_function terms of the GO release of the window (cellular_component excluded)", "name": "GO term name of that release"},
+  "reactome_pathway": {"id": "Reactome stable ID (R-HSA-*) of pathways that have >=1 member protein after ancestor propagation", "name": "Reactome pathway name (display only)"}
+ },
+ "relations_stored": {
+  "interacts_with": {"source": "protein", "target": "protein", "directed": false, "file_convention": "one row per pair, source < target (Ensembl ID order)", "weight": "STRING combined_score / 1000, only pairs with combined_score >= 700 (all channels incl. text mining)", "model_relation": "ppi (used in both directions, weighted)"},
+  "annotated_with": {"source": "protein", "target": "go_term", "directed": true, "weight": 1, "subtype": "GAF_direct: direct annotation from the human GAF of the window, any evidence code, NOT-qualified annotations removed; no propagation to ancestor terms", "model_relation": "prot>go and reverse go>prot"},
+  "go_child_of": {"source": "go_term (child)", "target": "go_term (parent)", "directed": true, "weight": 1, "subtype": "is_a or part_of between non-obsolete BP/MF terms (regulates relations not used)", "model_relation": "go_c>p and reverse go_p>c"},
+  "member_of": {"source": "protein", "target": "reactome_pathway", "directed": true, "weight": 1, "subtype": "lowest_level (as distributed with the Open Targets release) or ancestor_propagated (protein linked to every ancestor of its lowest-level pathways)", "model_relation": "prot>rx and reverse rx>prot"},
+  "subpathway_of": {"source": "reactome_pathway (child)", "target": "reactome_pathway (parent)", "directed": true, "weight": 1, "model_relation": "rx_c>p and reverse rx_p>c"}
+ },
+ "model_message_passing": "9 relation types (ppi, prot>go, go>prot, go_c>p, go_p>c, prot>rx, rx>prot, rx_c>p, rx_p>c); each relation matrix is normalised by the weighted in-degree of the receiving node (mean aggregation); no self-loop edges (each layer has a separate self-transformation); no duplicate edges.",
+ "disease_seeds": {"definition": "per (disease, protein, datasource) Open Targets direct association score from non-drug, non-literature datasources of the input-date OT release, rows with score > 0.1; seed score of a protein for a disease = max over datasources", "role": "protein input features of the disease-conditioned model (seed indicator/score, RWR from seeds, etc.), NOT graph edges", "disease_id": "Open Targets 26.09 disease ID (EFO/MONDO/...); disease_id_input_release = ID in the input-date release (mapping chain in the paper's Methods)"},
+ "not_in_graph": "No drug, clinical-trial, ChEMBL or literature (Europe PMC) relation is part of the graph or of the seed sets; clinical labels are kept separately."
+}
